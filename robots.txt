@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ulv1423-star.github.io/qatta/sitemap.xml
